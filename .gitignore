@@ -1,0 +1,5 @@
+target/
+
+target/
+k8s/mysql-secret.yaml
+kubeconfig
